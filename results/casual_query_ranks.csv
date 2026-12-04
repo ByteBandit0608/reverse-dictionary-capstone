@@ -1,0 +1,101 @@
+target_word,query_group,casual_description,confidence,bm25_rank,sentence-transformers/all-mpnet-base-v2_rank,.\models\mpnet_finetuned_final_rank
+Ablactation,single,the process of gradually stopping nursing a baby and switching it over to other food,high,1001,3,1
+Adnate,single,"fused onto a different plant part, the way stamens can be joined to a petal",medium,1001,80,30
+Amioid,single,"shaped like, or belonging to the family of, the primitive bowfin fish",medium,472,1001,1001
+Boxer,single,someone who fights with padded gloves in a ring,high,1001,5,14
+Breeding,single,the raising and mating of animals to produce young,high,1001,1001,290
+Buffet,single,a meal where the dishes sit out on a long table and guests serve themselves,high,1001,114,343
+Cartouch,single,"a carved or painted oval panel with curling scroll edges, used as ornament in old architecture",medium,70,87,10
+Carver,single,a person who shapes wood or stone into figures with a knife and chisel,high,111,1,12
+Challenge,single,a task that is difficult and really tests your ability,high,1001,721,178
+Clamp,single,a tool with jaws that hold two pieces tightly together while you work on them,high,2,20,3
+Contact,single,the act of getting in touch with someone,high,1001,82,65
+Drama,single,"a play written for the stage, especially a serious one",high,1001,34,15
+Eleventh,single,the one that comes right after the tenth in a series,high,1001,189,22
+Evoke,single,"to bring a memory, picture, or feeling to mind",high,1001,897,531
+Felicity,single,a state of great happiness and bliss,high,52,1,4
+Gladly,single,"willingly and with pleasure, without any reluctance",high,12,21,8
+Grating,single,"harsh and scraping to hear, like a sound that sets your teeth on edge",high,12,32,884
+Hawk,single,a swift bird of prey with a hooked beak that hunts by day,high,1001,1001,1001
+Heteronomy,single,"the condition of being ruled by laws or forces outside yourself, the opposite of self-rule",medium,811,4,2
+Hock,single,to leave a valuable item with a pawnbroker in exchange for a loan,medium,1001,1001,1001
+Interlocutory,single,"a provisional court ruling made during a case, before the final decision",medium,7,385,1001
+Intrigue,single,secret scheming to gain power or harm a rival,high,88,1,9
+Jural,single,relating to the law or to legal rights and duties,medium,1001,5,20
+Livable,single,"comfortable enough to dwell in, or just bearable",high,198,1,1
+Mat,single,a flat piece of material laid on the floor to wipe shoes on or soften a hard surface,high,37,732,690
+Modenese,single,"coming from or relating to Modena, a city in northern Italy",medium,7,1,1
+Nonability,single,a lack of the skill or power needed to do something,medium,1001,96,1
+Overalls,single,a one-piece work garment with a bib front and shoulder straps,high,1001,574,1001
+Paste,single,"a soft, wet mixture that makes things stick together",high,1001,168,45
+Posed,single,held a set position so someone could take your photo or paint your portrait,high,1001,29,6
+Primeness,single,the state of being in the earliest or finest condition,medium,457,2,48
+Prussian,single,belonging to the old German kingdom whose capital was Berlin,high,1001,5,5
+Regent,single,someone who rules a country while the monarch is too young or away,high,11,5,59
+Respect,single,a feeling of deep admiration for someone,high,1001,126,593
+Sadden,single,to make someone feel unhappy,high,144,40,40
+Sanctification,single,the act of making something holy or pure,high,1,1,1
+Sharp,single,having a fine edge that cuts easily,high,1,1,1
+Shortcoming,single,a fault or weakness that keeps someone from meeting a standard,high,1001,539,241
+Sly,single,crafty and secretive in a sneaky way,high,1001,9,23
+Spicule,single,"a tiny needle-shaped spike, as found in sponges or in the sun's atmosphere",medium,26,9,84
+Stretcher,single,a frame used to carry a sick or injured person,high,177,1,1
+Suit,single,a set of matching jacket and trousers,high,456,426,228
+Systematical,single,"arranged according to a clear, orderly plan",medium,291,544,244
+Tete-a-tete,single,a quiet private conversation between just two people,high,1,1,1
+Thickset,single,"solidly built with a broad, heavy body",high,370,12,1001
+Twister,single,a funnel of violently spinning wind that touches the ground,high,1001,1001,1001
+Unsecret,single,"openly known, with nothing hidden",medium,1001,63,117
+Water gauge,single,an instrument that shows the level or flow of water,high,156,9,3
+Whimper,single,"to make small, weak crying sounds",high,1001,32,21
+Wither,single,"to dry up and shrivel, or to slowly lose strength",high,1,2,20
+Antichthon,multiple,"an imagined mirror planet on the far side of the sun, or a person living at the exact opposite point on the globe",medium,4,1,15
+Bearing,multiple,"the way you carry yourself, a metal ball that lets a wheel turn freely, or the compass direction you are heading",high,1001,1001,100
+Birr,multiple,"a whirring or buzzing sound, great driving force, or the currency of Ethiopia",medium,2,5,6
+Blockade,multiple,"ships or troops sealing off a port so nothing moves in or out, or any such shutting off of passage",high,447,57,51
+Blot,multiple,"an ink stain on paper, to dab a wet page dry, or to spoil an otherwise good record",high,1,1,114
+Bolt,multiple,"a threaded metal pin that holds parts together, a sudden flash of lightning, or to dash away fast",high,40,13,12
+Caravel,multiple,"An older Portuguese sailing ship used for exploration, or a small fishing boat worked along the French coast.",medium,1,1,1
+Catalytic,multiple,"causing a chemical reaction without being changed itself, or setting off a big change in events",high,230,12,583
+Chase,multiple,"to run after someone or something, or to cut a design into metal with hand tools",medium,523,13,8
+Confiner,multiple,"someone who keeps others shut in or limits them, or an old word for a region lying along a border",low,79,3,1
+Coxcomb,multiple,"a vain man overly proud of his looks and clothes, or a jester's cap with a red crest",medium,28,2,8
+Crown,multiple,"the ornate headpiece a king wears, the very top of a hill or of a person's head, or a dentist's cap over a cracked tooth",high,14,17,30
+Cully,multiple,"an easy mark who is simple to fool, in old slang, or to trick someone like that",medium,125,9,513
+Disposition,multiple,"someone's usual mood and temperament, the way things are arranged, or a leaning toward doing something",high,17,23,21
+Draw,multiple,"to make a picture with a pencil, the result when neither side wins, or to pull out a gun",high,76,1,1
+Drift,multiple,"to be carried along by wind or water, the general sense of what someone means, or a heap of snow piled by wind",high,21,251,274
+Earmark,multiple,"to set something aside for a special purpose, or a notch cut in a farm animal's ear to show who owns it",high,738,2,16
+Emphatical,multiple,"A word spoken with strong stress, or a statement made forcefully to draw special attention.",medium,1,2,3
+Engage,multiple,"to take part or keep someone interested, to hire someone, or to interlock the way gears do",high,1001,2,1
+Fancy,multiple,"to want or like something, imagination and whim, or the elaborate decorative kind of dress or party",high,291,161,466
+Fell,multiple,"to cut down a tree, fierce and deadly, or a bleak hill or moor",high,9,37,1001
+Forbear,multiple,"to hold back from doing something, or an old-time spelling for a person you are descended from",medium,1001,194,970
+Gemmule,multiple,"a tiny bud on a plant or sponge, or a proposed microscopic particle of heredity",medium,81,26,54
+Grasp,multiple,"to grip something firmly, to understand something, or the reach of your hand",high,396,34,8
+Hough,multiple,"the backward-bending joint on a horse's hind leg, or to cripple an animal by cutting the tendon there",medium,21,11,27
+Hundreder,multiple,"A person eligible for a land-case jury in an old district, or the bailiff who governed that district.",low,2,1,8
+Hymen,multiple,"the thin membrane at the opening of the vagina, or the Greek god of marriage and weddings",high,1,2,1
+Improper,multiple,"rude and not socially acceptable, or a fraction with the top number larger than the bottom",high,1001,78,1001
+Intrenchment,multiple,"a ditch and bank dug as a fortification, or the slow encroachment on someone else's rights",medium,7,1,1
+Lack,multiple,"To be without something, or an old exclamation showing surprise or regret.",high,1,1,2
+Line,multiple,"a long thin stroke on paper, the queue at a shop till, or the words an actor speaks",high,466,9,72
+Lodge,multiple,"a small gatehouse or country cabin, a beaver's home, or to file a complaint formally",high,1001,6,206
+Love,multiple,"deep affection for someone, or the word a tennis umpire calls for a score of zero",high,2,3,26
+Main,multiple,"the most important one, a big underground pipe carrying water or gas, or the open sea",high,89,84,50
+Member,multiple,"someone who belongs to a club or group, an arm or a leg, or one piece of a larger structure",high,1001,106,183
+Monstrous,multiple,"huge and shocking, or like a frightening imaginary creature",high,1001,84,38
+Ovenbird,multiple,"A North American warbler, or a bird name used in Britain for species such as the willow warbler or long-tailed tit.",medium,1,1,1
+Parget,multiple,"A plaster coating used inside a chimney, or to cover a wall with plaster or paint.",low,2,10,3
+Pass,multiple,"to go by or through, a card that lets you in, or a gap between mountains",high,8,403,197
+Ranger,multiple,"a person who patrols and protects a park or forest, a mounted soldier, or a wanderer",high,31,1,2
+Reprise,multiple,"A ship captured back from an enemy, or to repay someone for a loss.",high,1,1,1
+Rise,multiple,"to go upward, an increase in prices, or to get out of bed",high,51,3,8
+Rosedrop,multiple,"A kind of earring, or a red nose eruption associated with heavy drinking.",low,1,1,1
+Simply,multiple,"merely and nothing more, or in a plain, unadorned way",high,42,3,7
+Slop,multiple,"to spill liquid messily, watery waste fed to pigs, or loose baggy trousers sailors wore",medium,3,13,9
+Sweet,multiple,"the sugary taste, a kind and gentle nature, or a British piece of candy",high,1001,161,70
+Tame,multiple,"an animal used to people rather than wild, dull and colorless, or to make a wild creature used to humans",high,1001,1001,1001
+Type,multiple,"a kind or category, to write by tapping keys, or a metal block used in old printing",high,3,139,349
+Undertake,multiple,"to agree to do a job or task, or to promise or guarantee something solemnly",high,2,10,67
+Weed,multiple,"a wild plant growing where it is not wanted, to pull such plants out, or the black clothes a widow once wore",high,111,19,48
