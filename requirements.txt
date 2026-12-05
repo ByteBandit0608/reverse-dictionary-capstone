@@ -4,3 +4,4 @@ scikit-learn
 sentence-transformers
 # needed only for the spaCy cross check in src/explore_pos.py
 spacy
+gradio
