@@ -65,37 +65,11 @@ Full dictionary, including target-word entries. Values are point estimates with 
 
 On the casual set, pretrained MPNet has the highest point estimates. The paired intervals do not establish a clear difference between pretrained and fine-tuned MPNet on this sample.
 
-## Re-running the evaluations
+## Reproducing the main results
 
-Run commands from the repository root. Some steps encode all dictionary definitions and can take a long time on CPU. Existing vector caches are saved as `.npy` files and reused when possible.
+From the repository root, run python src\run_main_results.py. It runs BM25/TF-IDF, the pretrained embedding models, fine-tuned MPNet, and the 100 casual descriptions. It calculates confidence intervals and paired comparisons, using the published fine-tuned model without retraining it.
 
-```powershell
-python src\run_all.py
-```
-
-This runs the split, BM25/TF-IDF baselines, POS analysis, and error analysis. It does **not** run the dense models, fine-tuning, bootstrap intervals, or casual evaluation. Those steps are separate:
-
-```powershell
-python src\run_dense.py
-python src\bootstrap_ci.py --B 10000
-```
-
-To train and evaluate fine-tuned MPNet (training data is under `results/stage6_finetuning/`):
-
-```powershell
-python -m pip install datasets
-python src\train_mpnet.py
-python src\evaluate_finetuned.py --model-dir artifacts\mpnet_finetuned_final
-```
-
-To run the casual test, first run BM25 and pretrained MPNet, then add the fine-tuned results using the saved release vectors:
-
-```powershell
-python src\evaluate_casual_queries.py --models sentence-transformers/all-mpnet-base-v2
-python src\evaluate_casual_queries.py --models .\models\mpnet_finetuned_final --doc-embeddings .\results\fine_tuned_embeddings.npy --skip-bm25
-```
-
-The scripts write their results under `results/`. `run_all.py` is not a one-command rerun of every result; there is not yet a single end-to-end runner. `requirements.txt` also does not pin package versions, so record the environment if exact reproduction is needed.
+Download the model and vectors first with `python src\fetch_assets.py`. Results go to a new temporary folder, and the script prints its path. If BGE or MiniLM vectors are not cached, the run may take hours on CPU. `python src\run_all.py` runs split generation, the lexical baselines, POS analysis, and error analysis.
 
 ## Main files
 
@@ -104,6 +78,7 @@ The scripts write their results under `results/`. `run_all.py` is not a one-comm
 - `src/train_mpnet.py` and `src/evaluate_finetuned.py` — fine-tuning and benchmark evaluation.
 - `src/bootstrap_ci.py` — intervals and paired comparisons on the 500-query test.
 - `src/evaluate_casual_queries.py` — casual-description test.
+- `src/run_main_results.py` — one-command runner for the main results.
 - `app.py` — local Gradio demo.
 - `results/` — result tables and reports; `splits/` — frozen split and query files.
 
