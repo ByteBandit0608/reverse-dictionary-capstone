@@ -1,0 +1,41 @@
+{
+  "model": "mpnet_finetuned",
+  "model_path": "/kaggle/input/datasets/rajbhrat/reverse-dictionary-capstone/reverse_dictionary_large_assets.zip/mpnet_finetuned_final",
+  "n_queries": 500,
+  "meta": {
+    "rows": 135907,
+    "n_words": 95286,
+    "rows_raw": 176009
+  },
+  "max_sequence_length": 128,
+  "table": [
+    {
+      "method": "mpnet_finetuned",
+      "model": "/kaggle/input/datasets/rajbhrat/reverse-dictionary-capstone/reverse_dictionary_large_assets.zip/mpnet_finetuned_final",
+      "protocol": "in_dictionary",
+      "recall@1": 0.998,
+      "recall@10": 1.0,
+      "recall@100": 1.0,
+      "median_rank": 1,
+      "pct_not_in_top1000": 0.0,
+      "pct_self_row_at_1": 99.8,
+      "recall_at_1_tolerant": 1.0,
+      "recall_at_10_tolerant": 1.0,
+      "recall_at_100_tolerant": 1.0
+    },
+    {
+      "method": "mpnet_finetuned",
+      "model": "/kaggle/input/datasets/rajbhrat/reverse-dictionary-capstone/reverse_dictionary_large_assets.zip/mpnet_finetuned_final",
+      "protocol": "leave_one_out",
+      "recall@1": 0.058,
+      "recall@10": 0.218,
+      "recall@100": 0.418,
+      "median_rank": 241,
+      "pct_not_in_top1000": 35.6,
+      "pct_self_row_at_1": 0.0,
+      "recall_at_1_tolerant": 0.066,
+      "recall_at_10_tolerant": 0.226,
+      "recall_at_100_tolerant": 0.426
+    }
+  ]
+}
