@@ -94,8 +94,8 @@ def encode(model, texts, cachepath):
             print("      using cached vectors %s" % (e.shape,))
             return e
     t0 = time.time()
-    e = model.encode(texts, batch_size=256, normalize_embeddings=True,
-                     convert_to_numpy=True, show_progress_bar=False)
+    e = model.encode(texts, batch_size=128, normalize_embeddings=True,
+                     convert_to_numpy=True, show_progress_bar=True)
     e = np.asarray(e, dtype=np.float32)
     np.save(cachepath, e)
     print("      encoded %d rows, dim %d, %.0fs" % (e.shape[0], e.shape[1], time.time() - t0))
