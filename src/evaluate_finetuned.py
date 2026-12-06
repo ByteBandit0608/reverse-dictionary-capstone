@@ -1,4 +1,3 @@
-
 """
 Evaluate the fine-tuned MPNet model on the Reverse Dictionary benchmark.
 
@@ -48,7 +47,7 @@ def evaluate(model_dir, max_len=128, use_cache=True):
     print(f"Benchmark queries: {len(qidx)}")
 
     print("\nLoading fine-tuned model:", model_dir)
-    model = SentenceTransformer(str(model_dir))
+    model = SentenceTransformer(str(model_dir), device="cuda" if __import__("torch").cuda.is_available() else "cpu")
     model.max_seq_length = max_len
 
     cache_path = results_dir / "emb_mpnet_finetuned.npy"
